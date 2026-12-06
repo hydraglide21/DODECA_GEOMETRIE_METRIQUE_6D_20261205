@@ -1,0 +1,6 @@
+DETERMINANT EXACT DE H
+======================
+
+0
+
+DEGRE TOTAL : 0
