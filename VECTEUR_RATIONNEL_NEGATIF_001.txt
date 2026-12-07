@@ -1,0 +1,9 @@
+VECTEUR PROPRE RATIONNEL EXACT
+
+Valeur propre : 8900719/846526464
+
+Vecteur dans la base (V1,V2,V3,V6) :
+Matrix([[-1], [0], [1], [0]])
+
+Verification Gv-lambda*v :
+Matrix([[0], [0], [0], [0]])

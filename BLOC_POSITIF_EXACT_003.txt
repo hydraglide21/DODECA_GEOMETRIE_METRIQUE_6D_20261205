@@ -1,0 +1,16 @@
+BLOC POSITIF : VERIFICATION EXACTE
+
+Polynome caracteristique :
+(198450*lambda**2 - 5985*lambda + 16)/198450
+
+VALEUR PROPRE 1 : 19/1260 - sqrt(233)/1260
+VECTEUR PROPRE :
+Matrix([[1], [13/8 - sqrt(233)/8]])
+RESIDU EXACT :
+Matrix([[0], [0]])
+
+VALEUR PROPRE 2 : sqrt(233)/1260 + 19/1260
+VECTEUR PROPRE :
+Matrix([[1], [13/8 + sqrt(233)/8]])
+RESIDU EXACT :
+Matrix([[0], [0]])
